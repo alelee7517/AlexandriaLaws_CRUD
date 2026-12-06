@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 # AlexandriaLaws_CRUD
 CRUD Application - Creating and Reading
 <img width="952" height="444" alt="image" src="https://github.com/user-attachments/assets/3b6c1403-03e4-4301-9e28-c75ba10d1ede" />
@@ -7,3 +8,6 @@ CRUD Application - Creating and Reading
 <img width="964" height="621" alt="image" src="https://github.com/user-attachments/assets/177c7bb2-5c44-4e23-a7c8-ecf4cb4dd150" />
 
 
+=======
+# gp-crud-create-read
+>>>>>>> Stashed changes
